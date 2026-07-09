@@ -28,15 +28,23 @@ main {
     padding-right: 0px;
 }
 
-.tr1{
+.tr1 {
     background-color: #00539b;
 }
-.trcinza{
+
+.trcinza {
     background-color: #959494;
 }
+
+
 
 table {
     background-color: white;
     margin: auto;
     width: 95%;
+}
+
+tr,
+.trcinza {
+    text-align: center;
 }
