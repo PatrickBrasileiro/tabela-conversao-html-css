@@ -1,0 +1,42 @@
+/*Cabeçalho (header)*/
+body {
+    background-color: aliceblue;
+}
+
+header {
+    background-color: #00539b;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+    padding: 30px;
+    text-align: center;
+    /*Centralização do texto*/
+}
+
+header h1,
+header h5 {
+    margin: 5px;
+}
+
+main {
+    background-color: yellow;
+    width: 50%;
+    margin: 15px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.tr1{
+    background-color: #00539b;
+}
+.trcinza{
+    background-color: #959494;
+}
+
+table {
+    background-color: white;
+    margin: auto;
+    width: 95%;
+}
